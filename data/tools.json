@@ -8003,5 +8003,23 @@
       "mobile",
       "mcp"
     ]
+  },
+  {
+    "id": "462",
+    "name": "Adun",
+    "slug": "adun",
+    "description": "Adun is an AI tutor that checks your reasoning and gives you a new problem to try.",
+    "website": "https://adun.dev/",
+    "pricing": "PAID",
+    "featured": false,
+    "verified": false,
+    "apiAvailable": false,
+    "categorySlug": "education",
+    "tags": [
+      "self-study",
+      "ai-tutor",
+      "reasoning",
+      "practice"
+    ]
   }
 ]

@@ -8003,5 +8003,24 @@
       "mobile",
       "mcp"
     ]
+  },
+  {
+    "id": "462",
+    "name": "Health Vietnam",
+    "slug": "health-vietnam",
+    "description": "Educational health platform offering 60 browser-private clinical tools, 52 health quizzes, and a zero-auth read-only Remote MCP with 12 tools.",
+    "website": "https://healthvietnam.com",
+    "pricing": "FREE",
+    "featured": false,
+    "verified": false,
+    "apiAvailable": true,
+    "categorySlug": "research",
+    "tags": [
+      "healthcare",
+      "clinical-tools",
+      "mcp",
+      "education",
+      "zero-phi"
+    ]
   }
 ]

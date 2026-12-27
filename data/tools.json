@@ -8003,5 +8003,22 @@
       "mobile",
       "mcp"
     ]
+  },
+  {
+    "id": "462",
+    "name": "LobbyClip",
+    "slug": "lobbyclip",
+    "description": "Generate Hotel Lobby-style duo clips from two photos of friends, couples or pets, with paid 1–15-second MP4 exports in 480p or 720p.",
+    "website": "https://www.lobbyclip.com/",
+    "pricing": "PAID",
+    "featured": false,
+    "verified": false,
+    "apiAvailable": false,
+    "categorySlug": "video",
+    "tags": [
+      "photo-to-video",
+      "duo-clips",
+      "content-creation"
+    ]
   }
 ]

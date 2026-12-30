@@ -8057,5 +8057,23 @@
       "ai-workforce",
       "productivity"
     ]
+  },
+  {
+    "id: "465",
+    "name": "AI Manga translator",
+    "slug": "ai-manga-translator",
+    "description": "Ficory LLC’s enterprise-grade AI manga translator enables the reading of manga in all supported languages, offering personalized batch and custom translation services. Studios can utilize a comprehensive, online, Photoshop-style editor, while individual users can integrate the API into their own workflows.",
+    "website": "https://www.mangatranslate.com/ko/ai-manga-translator/",
+    "pricing": "FREEMIUM",
+    "featured": false,
+    "verified": true,
+    "apiAvailable": true,
+    "categorySlug": "translation",
+    "tags": [
+      "manga-translation",
+      "image-editing",
+      "batch-translation",
+      "workflow-api"
+    ]
   }
 ]

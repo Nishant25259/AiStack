@@ -8006,6 +8006,79 @@
   },
   {
     "id": "462",
+    
+    "name": "FlipWorth",
+    "slug": "flipworth",
+    "description": "Photo-based resale price research for secondhand sellers: snap an item and get an estimated resale range, a buy or pass verdict, a suggested list price and where to sell it. Free to try in the browser, also on iPhone.",
+    "website": "https://flipworth.silentdirectivellc.com/?utm_source=aistack&utm_medium=resource-directory",
+    "pricing": "FREEMIUM",
+    "featured": false,
+    "verified": false,
+    "apiAvailable": false,
+    "categorySlug": "ecommerce",
+    "tags": [
+      "resale",
+      "pricing",
+      "ecommerce",
+      "reselling"
+      ]
+   },
+   {
+     "id":"463",
+    "name": "Sofia",
+    "slug": "sofia",
+    "description": "Small businesses can turn photos into social captions and schedule approved posts through WhatsApp.",
+    "website": "https://www.sofia-post.com/en",
+    "pricing": "FREEMIUM",
+    "featured": false,
+    "verified": false,
+    "apiAvailable": true,
+    "categorySlug": "seo-marketing",
+    "tags": [
+      "social-media",
+      "copywriting",
+      "scheduling",
+      "whatsapp"
+    ]
+  },
+    {
+    "id": "464",
+    "name": "Orkas",
+    "slug": "orkas",
+    "categorySlug": "productivity",
+    "description": "Open-source, local-first desktop AI workforce coordinated by a Commander through one chat; free core, model/service costs may apply.",
+    "pricing": "FREE",
+    "website": "https://orkas.ai/?source=dir_aistack",
+    "featured": false,
+    "verified": false,
+    "apiAvailable": false,
+    "tags": [
+      "local-first",
+      "desktop",
+      "ai-workforce",
+      "productivity"
+    ]
+  },
+  {
+    "id: "465",
+    "name": "AI Manga translator",
+    "slug": "ai-manga-translator",
+    "description": "Ficory LLC’s enterprise-grade AI manga translator enables the reading of manga in all supported languages, offering personalized batch and custom translation services. Studios can utilize a comprehensive, online, Photoshop-style editor, while individual users can integrate the API into their own workflows.",
+    "website": "https://www.mangatranslate.com/ko/ai-manga-translator/",
+    "pricing": "FREEMIUM",
+    "featured": false,
+    "verified": true,
+    "apiAvailable": true,
+    "categorySlug": "translation",
+    "tags": [
+      "manga-translation",
+      "image-editing",
+      "batch-translation",
+      "workflow-api"
+    ]
+  },
+  {
+  "id": "466",
     "name": "Health Vietnam",
     "slug": "health-vietnam",
     "description": "Educational health platform offering 60 browser-private clinical tools, 52 health quizzes, and a zero-auth read-only Remote MCP with 12 tools.",
@@ -8021,6 +8094,6 @@
       "mcp",
       "education",
       "zero-phi"
-    ]
-  }
+     ]
+   }
 ]

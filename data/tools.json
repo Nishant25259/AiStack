@@ -8020,6 +8020,24 @@
       "pricing",
       "ecommerce",
       "reselling"
+      ]
+   },
+   {
+     "id":"463",
+    "name": "Sofia",
+    "slug": "sofia",
+    "description": "Small businesses can turn photos into social captions and schedule approved posts through WhatsApp.",
+    "website": "https://www.sofia-post.com/en",
+    "pricing": "FREEMIUM",
+    "featured": false,
+    "verified": false,
+    "apiAvailable": true,
+    "categorySlug": "seo-marketing",
+    "tags": [
+      "social-media",
+      "copywriting",
+      "scheduling",
+      "whatsapp"
     ]
   }
 ]

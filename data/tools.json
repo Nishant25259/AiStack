@@ -8060,7 +8060,7 @@
     ]
   },
   {
-    "id: "465",
+    "id": "465",
     "name": "AI Manga translator",
     "slug": "ai-manga-translator",
     "description": "Ficory LLC’s enterprise-grade AI manga translator enables the reading of manga in all supported languages, offering personalized batch and custom translation services. Studios can utilize a comprehensive, online, Photoshop-style editor, while individual users can integrate the API into their own workflows.",
@@ -8095,5 +8095,24 @@
       "education",
       "zero-phi"
      ]
-   }
+   },
+  {
+    "id": "467",
+    "name": "MartLLM",
+    "slug": "martllm",
+    "description": "One API key for video, image, music, speech and chat models, billed per request from prepaid credit, with an MCP server for AI agents.",
+    "website": "https://martllm.com/?ref=agent:aistack",
+    "pricing": "PAID",
+    "featured": false,
+    "verified": false,
+    "apiAvailable": true,
+    "categorySlug": "open-source-ai",
+    "tags": [
+      "api-gateway",
+      "video-generation",
+      "image-generation",
+      "mcp",
+      "text-to-speech"
+    ]
+  }
 ]
